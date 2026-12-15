@@ -5,6 +5,19 @@ All notable changes to LLMKube will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.11.3](https://github.com/defilantech/LLMKube/compare/v0.11.2...v0.11.3) (2026-12-15)
+
+
+### Features
+
+* **api:** keep the runtime cache on a claim of its own ([#2681](https://github.com/defilantech/LLMKube/issues/2681)) ([058a7c8](https://github.com/defilantech/LLMKube/commit/058a7c88d09404dfaaf6189a21b4d97d5f036fc8))
+* **model:** verify Socair directory attestations for multi-file Models ([#2686](https://github.com/defilantech/LLMKube/issues/2686)) ([a4f4832](https://github.com/defilantech/LLMKube/commit/a4f483227fb576d810d63d8978087bb264fac764))
+
+
+### Bug Fixes
+
+* **controller:** allow the runtime cache under --model-cache-prep=never ([#2680](https://github.com/defilantech/LLMKube/issues/2680)) ([c2cd0b7](https://github.com/defilantech/LLMKube/commit/c2cd0b741f3ee6a0b9110465ceae5c8ec5573b24))
+
 ## [0.11.2](https://github.com/defilantech/LLMKube/compare/v0.11.1...v0.11.2) (2026-12-12)
 
 
